@@ -1,0 +1,14 @@
+
+{"@@locale": "en",
+    "noInternet": "No internet connection",
+    "serverError": "Oops, something went wrong. Please try again later!",
+    "shortLink": "Shorten link",
+    "shorten": "Shorten",
+    "recentlyShortenedUrls": "Recently shortened URLs",
+    "pleaseEnterValidUrl": "Please enter a valid URL",
+    "successfully": "successfully",
+    "loading": "Loading",
+    "copiedToClipboard": "Copied to clipboard"
+
+
+}

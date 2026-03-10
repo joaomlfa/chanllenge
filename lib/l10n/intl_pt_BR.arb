@@ -1,0 +1,12 @@
+{
+    "@@locale": "pt_BR",
+    "noInternet": "Sem conexão com a internet",
+    "serverError": "Ops, algo deu errado. Tente novamente mais tarde!",
+    "shortLink": "Encurtar link",
+    "shorten": "Encurtar",
+    "recentlyShortenedUrls": "URLs recentemente encurtadas",
+    "pleaseEnterValidUrl": "Por favor, insira uma URL válida",
+    "successfully": "com sucesso",
+    "loading": "Carregando",
+    "copiedToClipboard": "Copiado para a área de transferência"
+}
